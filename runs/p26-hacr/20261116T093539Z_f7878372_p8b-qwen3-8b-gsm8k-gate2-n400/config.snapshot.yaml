@@ -1,0 +1,36 @@
+experiment: p26_hacr
+model_name: qwen3-8b
+benchmark: gsm8k
+split: gate2
+arms:
+- clean_free
+- clean
+- hold_resample_w1_clean
+- burst_uncompensated
+- hacr_temporal_hold
+- temp_resampling
+- hold_resample_w1
+n_items: 400
+n_seeds: 3
+prefix_len: 80
+max_new_tokens: 512
+n_bursts: 6
+burst_len: 3
+head_fraction: 0.5
+calibration_rule: G1R-calibration-v1
+tau_h: 1.1620033979415894
+q_step: 0.8054497838020325
+q_pre: 1.1480191946029663
+q_post: 1.1620033979415894
+q_pre_is_neg_inf: false
+q_post_is_neg_inf: false
+calib_path: runs\p26-hacr\calib_qwen3-8b_gsm8k_g1r.pt
+calib_sha256: e6c760d341d3c023783e7da1c8b4fcb204e6612022919bc94d4853e2613f865f
+calib_pt_sha256: e6c760d341d3c023783e7da1c8b4fcb204e6612022919bc94d4853e2613f865f
+calib_sidecar_sha256: 254137b4df09aa19ff5f78c9633fc3859112a0b58650f73ca4da9fdc44c1b520
+code_hashes:
+  run_p26_hacr.py: 245e71d3413a3bbe3def561464cf06f1eb42dfb5554858ca083ea5a6fc811294
+  homeostatic_kv_rollback.py: 899dbede4816cd4a9792d5602939fbefd509dd8746ecee03f2091d7a62d4eb1c
+gate_prefix_only: true
+gate_max_pos: 80
+seed: 42

@@ -1,0 +1,6 @@
+experiment: p26_b1_temporal_pilot
+model_name: qwen3-8b
+n_items: 50
+max_new_tokens: 256
+head_fraction: 0.4
+seed: 42

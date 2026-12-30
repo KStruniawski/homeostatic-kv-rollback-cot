@@ -1,0 +1,28 @@
+{
+  "experiment": "p26_b1_temporal_pilot",
+  "run_id": "20261113T110620Z_d71db335_cpu-smoke",
+  "status": "success",
+  "error": null,
+  "started_at": "2026-11-13T11:06:20.265132+00:00",
+  "finished_at": "2026-11-13T11:06:24.767683+00:00",
+  "duration_seconds": 4.502551,
+  "git_commit": "d71db335",
+  "git_dirty": true,
+  "host": {
+    "hostname": "MacBook-Air-7.local",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "python": "3.11.0",
+    "torch": "2.14.0",
+    "cuda_available": false
+  },
+  "models": [
+    {
+      "hf_id": "hf-internal-testing/tiny-random-LlamaForCausalLM",
+      "revision": null,
+      "commit_hash": "9fb191250dd56d0ba7ec9785a025ed29c03d5998",
+      "dtype": "torch.float32"
+    }
+  ],
+  "notes": "",
+  "extra": {}
+}

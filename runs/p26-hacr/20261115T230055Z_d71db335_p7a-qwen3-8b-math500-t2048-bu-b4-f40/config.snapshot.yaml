@@ -1,0 +1,30 @@
+experiment: p26_hacr
+model_name: qwen3-8b
+benchmark: math500
+split: gate1
+arms:
+- burst_uncompensated
+n_items: 50
+n_seeds: 3
+prefix_len: 80
+max_new_tokens: 2048
+n_bursts: 4
+burst_len: 3
+head_fraction: 0.4
+calibration_rule: G1R-calibration-v1
+tau_h: 2.29738712310791
+q_step: 1.2126492261886597
+q_pre: 1.35747230052948
+q_post: 2.29738712310791
+q_pre_is_neg_inf: false
+q_post_is_neg_inf: false
+calib_path: runs\p26-hacr\calib_qwen3-8b_math500_t2048_g1r.pt
+calib_sha256: abb460e5be2d6964e3db1b6fcc2a8c0046ad7c6ea5a6966a4e1bf115e3f5eb6b
+calib_pt_sha256: abb460e5be2d6964e3db1b6fcc2a8c0046ad7c6ea5a6966a4e1bf115e3f5eb6b
+calib_sidecar_sha256: 555428ae70e61ffbe6c758e245ecedc3598bd50d55c23c59a0085050ef9b5c03
+code_hashes:
+  run_p26_hacr.py: 42cbc295fce2572907113ebdac4dd72237b705f79a3e818332b536c811c20e89
+  homeostatic_kv_rollback.py: 899dbede4816cd4a9792d5602939fbefd509dd8746ecee03f2091d7a62d4eb1c
+gate_prefix_only: true
+gate_max_pos: 80
+seed: 1000

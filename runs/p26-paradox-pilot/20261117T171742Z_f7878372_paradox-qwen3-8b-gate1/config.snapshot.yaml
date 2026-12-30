@@ -1,0 +1,19 @@
+experiment: p26_paradox_pilot
+model_name: qwen3-8b
+benchmark: gsm8k
+split: gate1
+arms:
+- clean
+- burst_uncompensated
+- hacr_temporal_hold
+- coincidence_ema_hold
+- token_agreement_fork
+n_items: 50
+n_seeds: 3
+prefix_len: 80
+max_new_tokens: 512
+n_bursts: 6
+burst_len: 3
+head_fraction: 0.5
+lookahead_steps: 2
+seed: 1000

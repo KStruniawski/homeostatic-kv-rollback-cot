@@ -1,0 +1,27 @@
+experiment: p26_hacr
+model_name: llama-3.1-8b
+benchmark: gsm8k
+split: gate1
+arms:
+- clean
+- burst_uncompensated
+n_items: 50
+n_seeds: 3
+prefix_len: 80
+max_new_tokens: 512
+n_bursts: 6
+burst_len: 3
+head_fraction: 0.5
+calibration_rule: G1R-calibration-v1
+tau_h: 2.0004560947418213
+q_step: 1.2532743215560913
+q_pre: 1.8578821420669556
+q_post: 2.0004560947418213
+q_pre_is_neg_inf: false
+q_post_is_neg_inf: false
+calib_path: runs\p26-hacr\calib_llama-3_1-8b_gsm8k_g1r.pt
+calib_sha256: a36aa0fb093397d126e50f2ec39b72caef4c07de4496c2e40527d2d3d6139c63
+code_hashes:
+  run_p26_hacr.py: 84ed414ada357a2d34cbe100af1db032726f995636a4dc58f064d44667e4d29d
+  homeostatic_kv_rollback.py: 0b35e7b4e2649746efe5bd4c17f83e138b05b8eb4b892817af7423e163b4a2a1
+seed: 1000

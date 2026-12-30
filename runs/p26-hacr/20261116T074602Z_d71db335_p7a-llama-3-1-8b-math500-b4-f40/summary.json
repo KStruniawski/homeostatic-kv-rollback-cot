@@ -1,0 +1,44 @@
+{
+  "model_name": "llama-3.1-8b",
+  "benchmark": "math500",
+  "split": "gate1",
+  "calibration_rule": "G1R-calibration-v1",
+  "calib_path": "runs\\p26-hacr\\calib_llama-3_1-8b_math500_g1r.pt",
+  "calib_sha256": "41f0987a7ba45968cdf9a1f1ed550cba9e0d02681e6f0048a699f14d83418380",
+  "calib_pt_sha256": "41f0987a7ba45968cdf9a1f1ed550cba9e0d02681e6f0048a699f14d83418380",
+  "calib_sidecar_sha256": "2d8db0686a221f2d8bc56df5cefa1c4c40f157b12fe370f0b39d2eb23c01ccbb",
+  "tau_h": 2.357771396636963,
+  "tau_h_components": {
+    "q_step": 1.351769208908081,
+    "q_pre": 1.8228681087493896,
+    "q_post": 2.357771396636963,
+    "q_pre_is_neg_inf": false,
+    "q_post_is_neg_inf": false
+  },
+  "loop_equivalence_ok": true,
+  "clean_truncation_void": true,
+  "arms": {
+    "clean": {
+      "n": 50,
+      "accuracy_primary": 0.42,
+      "accuracy_raw": 0.42,
+      "answer_format_rate": 0.78,
+      "truncation_rate": 0.22,
+      "degenerate_rate": 0.02,
+      "eos_suppressed_rate": 0.0,
+      "mean_forward_passes": 469.04,
+      "budget_mismatch_count": 0
+    },
+    "burst_uncompensated": {
+      "n": 150,
+      "accuracy_primary": 0.44666666666666666,
+      "accuracy_raw": 0.44666666666666666,
+      "answer_format_rate": 0.7866666666666666,
+      "truncation_rate": 0.2,
+      "degenerate_rate": 0.013333333333333334,
+      "eos_suppressed_rate": 0.0,
+      "mean_forward_passes": 444.53333333333336,
+      "budget_mismatch_count": 0
+    }
+  }
+}

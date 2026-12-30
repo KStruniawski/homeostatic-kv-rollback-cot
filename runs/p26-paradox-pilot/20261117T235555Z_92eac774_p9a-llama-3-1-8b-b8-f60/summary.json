@@ -1,0 +1,29 @@
+{
+  "model_name": "llama-3.1-8b",
+  "benchmark": "gsm8k",
+  "split": "p9_dose50",
+  "arms": {
+    "clean": {
+      "n": 50,
+      "accuracy_primary": 0.78,
+      "accuracy_raw": 0.8,
+      "answer_format_rate": 0.92,
+      "truncation_rate": 0.04,
+      "mean_forward_passes": 253.42,
+      "mean_divergences": 0.0,
+      "mean_chose_hold": 0.0,
+      "budget_mismatch_count": 0
+    },
+    "burst_uncompensated": {
+      "n": 150,
+      "accuracy_primary": 0.74,
+      "accuracy_raw": 0.7466666666666667,
+      "answer_format_rate": 0.9266666666666666,
+      "truncation_rate": 0.04666666666666667,
+      "mean_forward_passes": 254.68666666666667,
+      "mean_divergences": 0.0,
+      "mean_chose_hold": 0.0,
+      "budget_mismatch_count": 0
+    }
+  }
+}

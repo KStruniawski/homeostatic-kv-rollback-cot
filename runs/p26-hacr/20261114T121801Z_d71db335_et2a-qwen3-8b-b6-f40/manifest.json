@@ -1,0 +1,29 @@
+{
+  "experiment": "p26_hacr",
+  "run_id": "20261114T121801Z_d71db335_et2a-qwen3-8b-b6-f40",
+  "status": "success",
+  "error": null,
+  "started_at": "2026-11-14T12:18:01.787580+00:00",
+  "finished_at": "2026-11-14T12:53:38.579071+00:00",
+  "duration_seconds": 2136.791491,
+  "git_commit": "d71db335",
+  "git_dirty": true,
+  "host": {
+    "hostname": "SR_78_A",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.5",
+    "torch": "2.8.0+cu129",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+  },
+  "models": [
+    {
+      "hf_id": "Qwen/Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+      "commit_hash": "b968826d9c46dd6066d109eabc6255188de91218",
+      "dtype": "torch.bfloat16"
+    }
+  ],
+  "notes": "",
+  "extra": {}
+}

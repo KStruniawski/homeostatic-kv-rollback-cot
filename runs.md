@@ -1,0 +1,22 @@
+# Paper 26 Run Manifest Ledger (`papers/26-homeostatic-kv-rollback/runs.md`)
+
+## Canonical Run Registry
+
+| Gate / Phase | Date | Run ID | Model | Benchmark | $N \times K$ | Prefix $L_{\text{prefix}}$ | $\Delta \mathcal{B}_{\text{realized}}$ | Status & Write-up |
+| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :---: | :--- |
+| Gate 1 Pilot (`(4, 0.40)`) | 2026-11-14 | `20261114T050428Z_d71db335_gate1-llama-3-1-8b-gsm8k` | `Llama-3.1-8B-Instruct` | GSM8K | $50 \times 3$ | $80$ | $+7.33\text{ pp}$ headroom | Complete ([STATE.md](.context/STATE.md#L138)) |
+| Etap 2a (`headroom_2`, `(6, 0.40)`) | 2026-11-14 | `20261114T121801Z_d71db335_et2a-qwen3-8b-b6-f40` | `Qwen3-8B` | GSM8K | $50 \times 3$ | $80$ | $+3.33\text{ pp}$ headroom | Complete ([STATE.md](.context/STATE.md#L226)) |
+| Etap 2a (`headroom_2`, `(6, 0.40)`) | 2026-11-14 | `20261114T130045Z_d71db335_et2a-llama-3-1-8b-b6-f40` | `Llama-3.1-8B-Instruct` | GSM8K | $50 \times 3$ | $80$ | $+2.67\text{ pp}$ headroom | Complete ([STATE.md](.context/STATE.md#L226)) |
+| Etap 2a (`headroom_2`, `(6, 0.50)`) | 2026-11-14 | `20261114T132522Z_d71db335_et2a-qwen3-8b-b6-f50` | `Qwen3-8B` | GSM8K | $50 \times 3$ | $80$ | $+8.67\text{ pp}$ headroom | Complete ([STATE.md](.context/STATE.md#L226)) |
+| Etap 2a (`headroom_2`, `(6, 0.50)`) | 2026-11-14 | `20261114T140259Z_d71db335_et2a-llama-3-1-8b-b6-f50` | `Llama-3.1-8B-Instruct` | GSM8K | $50 \times 3$ | $80$ | $+8.00\text{ pp}$ headroom | Complete ([STATE.md](.context/STATE.md#L226)) |
+| Gate 1 Etap 2b (`mini_pilot_9`, `(6, 0.50)`) | 2026-11-14 | `20261114T171229Z_d71db335_et2b-qwen3-8b-b6-f50` | `Qwen3-8B` | GSM8K | $50 \times 3$ | $80$ | $+8.67\text{ pp}$ headroom | Complete (`w=5` null/neg, [STATE.md](.context/STATE.md#L261)) |
+| Gate 1 Etap 2b (`mini_pilot_9`, `(6, 0.50)`) | 2026-11-15 | `20261115T070707Z_d71db335_et2b-llama-3-1-8b-b6-f50` | `Llama-3.1-8B-Instruct` | GSM8K | $50 \times 3$ | $80$ | $+8.00\text{ pp}$ headroom | Complete (`w=5` null/neg, [STATE.md](.context/STATE.md#L261)) |
+| Stage A (`headroom_2`, `T_max=768`, `(4, 0.40)`) | 2026-11-15 | `20261115T210650Z_d71db335_p7a-qwen3-8b-math500-b4-f40` | `Qwen3-8B` | MATH-500 | $50 \times 3$ | $80$ | Void (`30%` trunc) | Complete (Void, [STATE.md](.context/STATE.md#L336)) |
+| Stage A (`clean`, `T_max=2048`) | 2026-11-15 | `20261115T223826Z_d71db335_p7a-qwen3-8b-math500-t2048-clean` | `Qwen3-8B` | MATH-500 | $50 \times 1$ | $80$ | `2%` clean trunc | Complete ([STATE.md](.context/STATE.md#L336)) |
+| Stage A (`burst_uncomp`, `T_max=2048`, `(4, 0.40)`) | 2026-11-15 | `20261115T230055Z_d71db335_p7a-qwen3-8b-math500-t2048-bu-b4-f40` | `Qwen3-8B` | MATH-500 | $50 \times 3$ | $80$ | $+3.33\text{ pp}$ headroom | Complete ([STATE.md](.context/STATE.md#L336)) |
+| Stage A (`burst_uncomp`, `T_max=2048`, `(6, 0.40)`) | 2026-11-16 | `20261116T000751Z_d71db335_p7a-qwen3-8b-math500-t2048-bu-b6-f40` | `Qwen3-8B` | MATH-500 | $50 \times 3$ | $80$ | $+4.67\text{ pp}$ headroom | Complete ([STATE.md](.context/STATE.md#L336)) |
+| Stage A (`burst_uncomp`, `T_max=2048`, `(6, 0.50)`) | 2026-11-16 | `20261116T010552Z_d71db335_p7a-qwen3-8b-math500-t2048-bu-b6-f50` | `Qwen3-8B` | MATH-500 | $50 \times 3$ | $80$ | $+9.33\text{ pp}$ headroom | Complete ([STATE.md](.context/STATE.md#L336)) |
+| Stage A (`pilot_w1_7`, `T_max=2048`, `(6, 0.50)`) | 2026-11-16 | `20261116T021108Z_d71db335_p7a-qwen3-8b-math500-t2048-w1-b6-f50` | `Qwen3-8B` | MATH-500 | $50 \times 3$ | $80$ | $+9.33\text{ pp}$ headroom | Complete (STOP: `2/150` RB, [STATE.md](.context/STATE.md#L336)) |
+| Stage A (`headroom_2`, `T_max=768`, `(4, 0.40)`) | 2026-11-16 | `20261116T074602Z_d71db335_p7a-llama-3-1-8b-math500-b4-f40` | `Llama-3.1-8B-Instruct` | MATH-500 | $50 \times 3$ | $80$ | Void (`22%` trunc) | Complete (Void, [STATE.md](.context/STATE.md#L336)) |
+| Stage B (`pilot_w1_7`, `T_max=512`, `(6, 0.50)`) | 2026-11-16 | `20261116T093539Z_f7878372_p8b-qwen3-8b-gsm8k-gate2-n400` | `Qwen3-8B` | GSM8K `gate2` | $400 \times 3$ | $80$ | $+4.92\text{ pp}$ headroom | Complete (`Negative`: `+0.17 pp`, `p=0.8736`, `clean_trunc=2.75%`, [STATE.md](.context/STATE.md#L383)) |
+| Stage B (`pilot_w1_7`, `T_max=512`, `(6, 0.50)`) | 2026-11-17 | `20261117T031930Z_f7878372_p8b-llama-3-1-8b-gsm8k-gate2-n400` | `Llama-3.1-8B-Instruct` | GSM8K `gate2` | $400 \times 3$ | $80$ | $+1.42\text{ pp}$ headroom | Complete (`Negative`: `-0.92 pp`, `p=0.2155`, [STATE.md](.context/STATE.md#L383)) |

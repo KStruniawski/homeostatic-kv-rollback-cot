@@ -1,0 +1,36 @@
+experiment: p26_hacr
+model_name: llama-3.1-8b
+benchmark: gsm8k
+split: gate2
+arms:
+- clean_free
+- clean
+- hold_resample_w1_clean
+- burst_uncompensated
+- hacr_temporal_hold
+- temp_resampling
+- hold_resample_w1
+n_items: 400
+n_seeds: 3
+prefix_len: 80
+max_new_tokens: 512
+n_bursts: 6
+burst_len: 3
+head_fraction: 0.5
+calibration_rule: G1R-calibration-v1
+tau_h: 2.0004560947418213
+q_step: 1.2532743215560913
+q_pre: 1.8578821420669556
+q_post: 2.0004560947418213
+q_pre_is_neg_inf: false
+q_post_is_neg_inf: false
+calib_path: runs\p26-hacr\calib_llama-3_1-8b_gsm8k_g1r.pt
+calib_sha256: f088149936ef196cf2f778501211784273a35c2dbb8b53449b3461d7fff43dc3
+calib_pt_sha256: f088149936ef196cf2f778501211784273a35c2dbb8b53449b3461d7fff43dc3
+calib_sidecar_sha256: 282f43ede8e3061735279b1bb2c3c82954ae69cb492fa46361f3095cc6f3d0d2
+code_hashes:
+  run_p26_hacr.py: 245e71d3413a3bbe3def561464cf06f1eb42dfb5554858ca083ea5a6fc811294
+  homeostatic_kv_rollback.py: 899dbede4816cd4a9792d5602939fbefd509dd8746ecee03f2091d7a62d4eb1c
+gate_prefix_only: true
+gate_max_pos: 80
+seed: 42

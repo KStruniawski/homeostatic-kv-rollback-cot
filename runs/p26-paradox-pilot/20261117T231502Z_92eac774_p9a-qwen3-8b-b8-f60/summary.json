@@ -1,0 +1,29 @@
+{
+  "model_name": "qwen3-8b",
+  "benchmark": "gsm8k",
+  "split": "p9_dose50",
+  "arms": {
+    "clean": {
+      "n": 50,
+      "accuracy_primary": 0.94,
+      "accuracy_raw": 0.94,
+      "answer_format_rate": 1.0,
+      "truncation_rate": 0.0,
+      "mean_forward_passes": 271.38,
+      "mean_divergences": 0.0,
+      "mean_chose_hold": 0.0,
+      "budget_mismatch_count": 0
+    },
+    "burst_uncompensated": {
+      "n": 150,
+      "accuracy_primary": 0.8266666666666667,
+      "accuracy_raw": 0.8266666666666667,
+      "answer_format_rate": 1.0,
+      "truncation_rate": 0.0,
+      "mean_forward_passes": 280.1,
+      "mean_divergences": 0.0,
+      "mean_chose_hold": 0.0,
+      "budget_mismatch_count": 0
+    }
+  }
+}

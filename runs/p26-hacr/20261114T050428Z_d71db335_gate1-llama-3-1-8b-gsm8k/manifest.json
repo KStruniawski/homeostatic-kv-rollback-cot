@@ -1,0 +1,29 @@
+{
+  "experiment": "p26_hacr",
+  "run_id": "20261114T050428Z_d71db335_gate1-llama-3-1-8b-gsm8k",
+  "status": "failed",
+  "error": "OSError: [Errno 22] Invalid argument",
+  "started_at": "2026-11-14T05:04:28.990435+00:00",
+  "finished_at": "2026-11-14T11:01:55.829919+00:00",
+  "duration_seconds": 21446.839484,
+  "git_commit": "d71db335",
+  "git_dirty": true,
+  "host": {
+    "hostname": "SR_78_A",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.5",
+    "torch": "2.8.0+cu129",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 4090"
+  },
+  "models": [
+    {
+      "hf_id": "meta-llama/Llama-3.1-8B-Instruct",
+      "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+      "commit_hash": "0e9e39f249a16976918f6564b8830bc894c89659",
+      "dtype": "torch.bfloat16"
+    }
+  ],
+  "notes": "",
+  "extra": {}
+}

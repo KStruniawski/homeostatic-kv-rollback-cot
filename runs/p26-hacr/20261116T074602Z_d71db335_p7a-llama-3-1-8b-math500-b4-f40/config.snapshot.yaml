@@ -1,0 +1,31 @@
+experiment: p26_hacr
+model_name: llama-3.1-8b
+benchmark: math500
+split: gate1
+arms:
+- clean
+- burst_uncompensated
+n_items: 50
+n_seeds: 3
+prefix_len: 80
+max_new_tokens: 768
+n_bursts: 4
+burst_len: 3
+head_fraction: 0.4
+calibration_rule: G1R-calibration-v1
+tau_h: 2.357771396636963
+q_step: 1.351769208908081
+q_pre: 1.8228681087493896
+q_post: 2.357771396636963
+q_pre_is_neg_inf: false
+q_post_is_neg_inf: false
+calib_path: runs\p26-hacr\calib_llama-3_1-8b_math500_g1r.pt
+calib_sha256: 41f0987a7ba45968cdf9a1f1ed550cba9e0d02681e6f0048a699f14d83418380
+calib_pt_sha256: 41f0987a7ba45968cdf9a1f1ed550cba9e0d02681e6f0048a699f14d83418380
+calib_sidecar_sha256: 2d8db0686a221f2d8bc56df5cefa1c4c40f157b12fe370f0b39d2eb23c01ccbb
+code_hashes:
+  run_p26_hacr.py: 42cbc295fce2572907113ebdac4dd72237b705f79a3e818332b536c811c20e89
+  homeostatic_kv_rollback.py: 899dbede4816cd4a9792d5602939fbefd509dd8746ecee03f2091d7a62d4eb1c
+gate_prefix_only: true
+gate_max_pos: 80
+seed: 1000

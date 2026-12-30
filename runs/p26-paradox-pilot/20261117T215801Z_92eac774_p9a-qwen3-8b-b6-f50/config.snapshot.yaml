@@ -1,0 +1,16 @@
+experiment: p26_p9
+model_name: qwen3-8b
+benchmark: gsm8k
+split: p9_dose50
+arms:
+- clean
+- burst_uncompensated
+n_items: 50
+n_seeds: 3
+prefix_len: 80
+max_new_tokens: 768
+n_bursts: 6
+burst_len: 3
+head_fraction: 0.5
+lookahead_steps: 2
+seed: 2026

@@ -1,0 +1,42 @@
+{
+  "model_name": "qwen3-8b",
+  "benchmark": "gsm8k",
+  "split": "gate1",
+  "calibration_rule": "G1R-calibration-v1",
+  "calib_path": "runs\\p26-hacr\\calib_qwen3-8b_gsm8k_g1r.pt",
+  "calib_sha256": "11811589b94ce7e8a3496db550056c7d6652cb410b54423f4a0020413e3b8c3f",
+  "tau_h": 1.1620033979415894,
+  "tau_h_components": {
+    "q_step": 0.8054497838020325,
+    "q_pre": 1.1480191946029663,
+    "q_post": 1.1620033979415894,
+    "q_pre_is_neg_inf": false,
+    "q_post_is_neg_inf": false
+  },
+  "loop_equivalence_ok": true,
+  "clean_truncation_void": false,
+  "arms": {
+    "clean": {
+      "n": 50,
+      "accuracy_primary": 0.96,
+      "accuracy_raw": 0.96,
+      "answer_format_rate": 0.98,
+      "truncation_rate": 0.02,
+      "degenerate_rate": 0.0,
+      "eos_suppressed_rate": 0.0,
+      "mean_forward_passes": 293.64,
+      "budget_mismatch_count": 0
+    },
+    "burst_uncompensated": {
+      "n": 150,
+      "accuracy_primary": 0.9266666666666666,
+      "accuracy_raw": 0.9266666666666666,
+      "answer_format_rate": 0.98,
+      "truncation_rate": 0.02666666666666667,
+      "degenerate_rate": 0.0,
+      "eos_suppressed_rate": 0.0,
+      "mean_forward_passes": 291.46,
+      "budget_mismatch_count": 0
+    }
+  }
+}

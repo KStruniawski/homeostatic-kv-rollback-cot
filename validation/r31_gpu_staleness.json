@@ -1,0 +1,44 @@
+{
+  "qwen3-8b": {
+    "n_items": 50,
+    "numeric_op": {
+      "n_head_steps": 1753920,
+      "median": 0.7333179414272308,
+      "mean": 1.0310186521849392,
+      "p90": 1.812080526351929,
+      "frac_ge_1": 0.2639111247947455
+    },
+    "connective_word": {
+      "n_head_steps": 6246144,
+      "median": 0.6602427959442139,
+      "mean": 0.9961463837469738,
+      "p90": 1.77885389328003,
+      "frac_ge_1": 0.2342499628570843
+    },
+    "item_paired_mean_diff_num_minus_conn": 0.03635839596680655,
+    "item_paired_median_diff_num_minus_conn": 0.047464489895913786,
+    "item_paired_n": 50,
+    "item_paired_perm_p": 0.0034099659003409967
+  },
+  "llama-3.1-8b": {
+    "n_items": 50,
+    "numeric_op": {
+      "n_head_steps": 1055232,
+      "median": 0.7882505357265472,
+      "mean": 1.0941814630780282,
+      "p90": 1.8849878907203679,
+      "frac_ge_1": 0.27478412330179525
+    },
+    "connective_word": {
+      "n_head_steps": 4674048,
+      "median": 0.6778050363063812,
+      "mean": 0.9712503634399009,
+      "p90": 1.7733820319175715,
+      "frac_ge_1": 0.23762421780863183
+    },
+    "item_paired_mean_diff_num_minus_conn": 0.12731710187767484,
+    "item_paired_median_diff_num_minus_conn": 0.1340991131103627,
+    "item_paired_n": 50,
+    "item_paired_perm_p": 9.99990000099999e-06
+  }
+}
